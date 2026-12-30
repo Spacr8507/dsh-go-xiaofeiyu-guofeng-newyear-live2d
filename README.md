@@ -10,7 +10,8 @@
 
 ## 下载
 
-- 文件：`小肥鱼_国风新年装_Live2D材质包.zip`
+- 仓库文件：`小肥鱼_国风新年装_Live2D材质包.zip`
+- Release 附件：`xiaofeiyu-guofeng-newyear-live2d.zip`（GitHub 显示名：`小肥鱼_国风新年装_Live2D材质包.zip`；GitHub Release 的底层资产名仅支持 ASCII）
 - 大小：3,907,556 字节
 - SHA-256：`865e28c923cd30ed3d898f68444f4d49847e6d40134434aae6d68bca0b302209`
 - Release：[v1.0.0](https://github.com/Spacr8507/dsh-go-xiaofeiyu-guofeng-newyear-live2d/releases/tag/v1.0.0)
